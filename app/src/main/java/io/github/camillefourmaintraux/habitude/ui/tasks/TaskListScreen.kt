@@ -45,9 +45,9 @@ import io.github.camillefourmaintraux.habitude.ui.theme.HabitudeTheme
  */
 @Composable
 fun TaskListRoute(
+    modifier: Modifier = Modifier,
     viewModel: TaskListViewModel = viewModel(factory = TaskListViewModel.Factory),
 ) {
-    // Collects the StateFlow only while the app is visible.
     val uiState by viewModel.uiState.collectAsStateWithLifecycle()
 
     TaskListScreen(
@@ -55,6 +55,7 @@ fun TaskListRoute(
         onAddTask = viewModel::addTask,
         onDoneChange = viewModel::setDone,
         onDeleteTask = viewModel::deleteTask,
+        modifier = modifier,
     )
 }
 
