@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">Habitude</string>
+    <string name="tasks_title">Tasks</string>
+    <string name="add_task">Add task</string>
+    <string name="delete_task">Delete task</string>
+    <string name="new_task">New task</string>
+    <string name="task_title_label">Title</string>
+    <string name="add">Add</string>
+    <string name="cancel">Cancel</string>
+    <string name="no_tasks">No tasks yet. Tap + to add one.</string>
 </resources>
